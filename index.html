@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>📊 Sales Dashboard</h1>
+
+<!-- Navigation -->
+<div class="nav">
+    <a href="about.html">📄 About This Study</a>
+</div>
+
+<!-- KPI Cards -->
+<div class="kpi-container">
+    <div class="card" id="revenue"></div>
+    <div class="card" id="orders"></div>
+    <div class="card" id="avg"></div>
+    <div class="card" id="units"></div>
+</div>
+
+<!-- Charts Grid -->
+<div class="grid">
+
+    <div class="chart-box">
+        <h3>Monthly Revenue</h3>
+        <canvas id="monthlyChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h3>Top Products</h3>
+        <canvas id="productChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h3>Category Distribution</h3>
+        <canvas id="categoryChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h3>Region Performance</h3>
+        <canvas id="regionChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h3>Order Segments</h3>
+        <canvas id="segmentChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h3>Revenue Distribution</h3>
+        <canvas id="distributionChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project Report - Sales Data Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📊 Sales Data Analyzer</h1>
+
+<div class="nav">
+    <a href="index.html">⬅ Back to Dashboard</a>
+</div>
+
+<div class="about-container">
+
+    <!-- INTRO -->
+    <section>
+        <h2>1. Introduction</h2>
+        <p>
+            This study focuses on analyzing sales data to understand business performance,
+            identify trends, and generate meaningful insights. In modern businesses,
+            large volumes of transactional data are generated daily, but without proper
+            analysis, this data cannot be effectively used for decision-making.
+        </p>
+        <p>
+            The main goal of this project is to transform raw sales data into clear,
+            visual insights using data analytics techniques.
+        </p>
+    </section>
+
+    <!-- PROBLEM -->
+    <section>
+        <h2>2. Problem Statement</h2>
+        <p>
+            Businesses often struggle to extract useful information from raw sales data.
+            Questions like:
+        </p>
+        <ul>
+            <li>Which products are performing best?</li>
+            <li>Which region generates the highest revenue?</li>
+            <li>How are sales changing over time?</li>
+        </ul>
+        <p>
+            are difficult to answer without proper analysis tools. This project addresses
+            these challenges by building a data-driven dashboard.
+        </p>
+    </section>
+
+    <!-- DATASET -->
+    <section>
+        <h2>3. Dataset Description</h2>
+        <p>
+            The dataset used in this study is a structured CSV file (<b>data.csv</b>)
+            where each record represents a single transaction.
+        </p>
+
+        <h3>Key Attributes:</h3>
+        <ul>
+            <li>Transaction ID</li>
+            <li>Product Name and Category</li>
+            <li>Units Sold</li>
+            <li>Unit Price</li>
+            <li>Total Revenue</li>
+            <li>Region</li>
+            <li>Payment Method</li>
+            <li>Date</li>
+        </ul>
+
+        <p>
+            This dataset allows analysis across multiple dimensions such as time,
+            product performance, and geographical distribution.
+        </p>
+    </section>
+
+    <!-- METHODOLOGY -->
+    <section>
+        <h2>4. Methodology</h2>
+        <p>The following steps were followed in this study:</p>
+
+        <ol>
+            <li>Data collection and loading using Python</li>
+            <li>Data cleaning (handling missing values and duplicates)</li>
+            <li>Feature engineering (extracting month, year, etc.)</li>
+            <li>Exploratory Data Analysis (EDA)</li>
+            <li>Statistical analysis using NumPy</li>
+            <li>Visualization using charts</li>
+        </ol>
+    </section>
+
+    <!-- ANALYSIS -->
+    <section>
+        <h2>5. Analysis Performed</h2>
+        <ul>
+            <li>Monthly revenue trend analysis</li>
+            <li>Identification of top-performing products</li>
+            <li>Category-wise revenue contribution</li>
+            <li>Region-wise performance analysis</li>
+            <li>Payment method distribution</li>
+            <li>Order segmentation (High vs Low value)</li>
+            <li>Revenue distribution analysis</li>
+            <li>Outlier detection</li>
+        </ul>
+    </section>
+
+    <!-- DASHBOARD GUIDE -->
+    <section>
+        <h2>6. Dashboard Interpretation</h2>
+        <p>The dashboard provides the following visual insights:</p>
+
+        <ul>
+            <li><b>Monthly Revenue Chart:</b> Shows growth or decline trends</li>
+            <li><b>Top Products:</b> Highlights best-performing items</li>
+            <li><b>Category Distribution:</b> Shows contribution by category</li>
+            <li><b>Region Performance:</b> Compares geographical sales</li>
+            <li><b>Order Segments:</b> High-value vs low-value orders</li>
+            <li><b>Revenue Distribution:</b> Spread of revenue values</li>
+        </ul>
+    </section>
+
+    <!-- RESULTS -->
+    <section>
+        <h2>7. Key Findings</h2>
+        <ul>
+            <li>Some product categories contribute significantly more revenue</li>
+            <li>A small number of products drive a large portion of sales</li>
+            <li>Regional performance varies significantly</li>
+            <li>Most transactions fall under low-value orders</li>
+            <li>Sales trends fluctuate over time</li>
+        </ul>
+    </section>
+
+    <!-- TECHNOLOGIES -->
+    <section>
+        <h2>8. Technologies Used</h2>
+        <ul>
+            <li><b>Python</b> – Data processing</li>
+            <li><b>Pandas</b> – Data analysis</li>
+            <li><b>NumPy</b> – Statistical operations</li>
+            <li><b>Flask</b> – Backend API</li>
+            <li><b>HTML, CSS, JavaScript</b> – Frontend</li>
+            <li><b>Chart.js</b> – Data visualization</li>
+        </ul>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section>
+        <h2>9. System Architecture</h2>
+        <p>
+            The system follows a simple architecture:
+        </p>
+        <ul>
+            <li>Data is processed using Python (analysis.py)</li>
+            <li>Flask (app.py) exposes APIs</li>
+            <li>Frontend fetches data using JavaScript</li>
+            <li>Charts are rendered using Chart.js</li>
+        </ul>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section>
+        <h2>10. Conclusion</h2>
+        <p>
+            This study demonstrates how raw sales data can be transformed into
+            actionable insights. The dashboard simplifies complex data into
+            easy-to-understand visuals, helping in better business decision-making.
+        </p>
+    </section>
+
+</div>
+
+</body>
+</html>
