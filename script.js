@@ -1,7 +1,10 @@
+// Base URL (Render backend)
+const BASE_URL = "https://sales-data-analyzer.onrender.com";
+
 // ==========================
 // KPI DATA
 // ==========================
-fetch("http://127.0.0.1:5000/kpis")
+fetch(`${BASE_URL}/kpis`)
 .then(res => res.json())
 .then(data => {
     document.getElementById("revenue").innerHTML = "Revenue<br>₹" + data.total_revenue;
@@ -13,7 +16,7 @@ fetch("http://127.0.0.1:5000/kpis")
 // ==========================
 // MONTHLY SALES
 // ==========================
-fetch("http://127.0.0.1:5000/monthly-sales")
+fetch(`${BASE_URL}/monthly-sales`)
 .then(res => res.json())
 .then(data => {
     new Chart(document.getElementById("monthlyChart"), {
@@ -31,7 +34,7 @@ fetch("http://127.0.0.1:5000/monthly-sales")
 // ==========================
 // TOP PRODUCTS
 // ==========================
-fetch("http://127.0.0.1:5000/top-products")
+fetch(`${BASE_URL}/top-products`)
 .then(res => res.json())
 .then(data => {
     new Chart(document.getElementById("productChart"), {
@@ -49,7 +52,7 @@ fetch("http://127.0.0.1:5000/top-products")
 // ==========================
 // CATEGORY PIE
 // ==========================
-fetch("http://127.0.0.1:5000/category-percentage")
+fetch(`${BASE_URL}/category-percentage`)
 .then(res => res.json())
 .then(data => {
     new Chart(document.getElementById("categoryChart"), {
@@ -66,7 +69,7 @@ fetch("http://127.0.0.1:5000/category-percentage")
 // ==========================
 // REGION CHART
 // ==========================
-fetch("http://127.0.0.1:5000/region-ranking")
+fetch(`${BASE_URL}/region-ranking`)
 .then(res => res.json())
 .then(data => {
     new Chart(document.getElementById("regionChart"), {
@@ -84,7 +87,7 @@ fetch("http://127.0.0.1:5000/region-ranking")
 // ==========================
 // ORDER SEGMENTS
 // ==========================
-fetch("http://127.0.0.1:5000/order-segments")
+fetch(`${BASE_URL}/order-segments`)
 .then(res => res.json())
 .then(data => {
     new Chart(document.getElementById("segmentChart"), {
@@ -104,7 +107,7 @@ fetch("http://127.0.0.1:5000/order-segments")
 // ==========================
 // DISTRIBUTION
 // ==========================
-fetch("http://127.0.0.1:5000/revenue-distribution")
+fetch(`${BASE_URL}/revenue-distribution`)
 .then(res => res.json())
 .then(data => {
     new Chart(document.getElementById("distributionChart"), {
